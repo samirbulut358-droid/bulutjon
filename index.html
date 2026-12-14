@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomaii — Explore, Dream, Discover</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="brand">
+                <span class="brand-badge"><i class="fa-solid fa-mountain-sun"></i></span>
+                <span class="brand-text">
+                    <strong>Pomaii</strong>
+                    <small>Explore, Dream, Discover.</small>
+                </span>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="burger" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <nav class="nav-menu">
+                <a href="#destinations" class="active">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#stories">Tours</a>
+                <a href="#stories">Travel Guide</a>
+                <a href="#offer">Blog</a>
+                <a href="#footer">About Us</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button type="button" class="icon-btn" aria-label="Favorites"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-btn" aria-label="Account"><i class="fa-regular fa-user"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-wrap">
+        <div class="container">
+            <div class="hero-card">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="eyebrow">EXPLORE THE WORLD</span>
+                    <h1>Discover Nature.<br>Find Your Escape.</h1>
+                    <p class="hero-sub">Breathtaking places, unforgettable experiences, crafted just for you.</p>
+                    <a href="#destinations" class="btn btn-amber">Explore Now</a>
+                </div>
+
+                <!-- Search Booking Bar -->
+                <form class="booking-bar" action="#destinations">
+                    <div class="booking-field">
+                        <label for="where-to"><i class="fa-solid fa-location-dot"></i> Where to?</label>
+                        <input id="where-to" type="text" placeholder="Any destination">
+                    </div>
+                    <div class="booking-field">
+                        <label for="check-in"><i class="fa-regular fa-calendar"></i> Check in</label>
+                        <input id="check-in" type="text" placeholder="Add dates">
+                    </div>
+                    <div class="booking-field">
+                        <label for="check-out"><i class="fa-regular fa-calendar-check"></i> Check out</label>
+                        <input id="check-out" type="text" placeholder="Add dates">
+                    </div>
+                    <div class="booking-field">
+                        <label for="travelers"><i class="fa-regular fa-user"></i> Travelers</label>
+                        <input id="travelers" type="text" placeholder="2 Travelers">
+                    </div>
+                    <button type="submit" class="btn btn-dark search-submit">Search</button>
+                </form>
+            </div>
+
+            <!-- Trust Strip -->
+            <div class="trust-strip">
+                <div class="trust-item">
+                    <span class="trust-icon"><i class="fa-regular fa-compass"></i></span>
+                    <div>
+                        <h4>Handpicked Destinations</h4>
+                        <p>Curated places you'll love.</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-icon"><i class="fa-solid fa-tag"></i></span>
+                    <div>
+                        <h4>Best Price Guarantee</h4>
+                        <p>Get the best deals always.</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                    <div>
+                        <h4>Safe &amp; Trusted Travel</h4>
+                        <p>Your safety is our priority.</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-icon"><i class="fa-solid fa-headset"></i></span>
+                    <div>
+                        <h4>24/7 Customer Support</h4>
+                        <p>We're here for you anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="destinations" class="section-block">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-title-group">
+                    <h2>Popular Destinations</h2>
+                    <span class="title-badge"><i class="fa-solid fa-location-dot"></i></span>
+                </div>
+                <a href="#stories" class="view-all">View All Destinations <span class="plus-circle">+</span></a>
+            </div>
+
+            <div class="destinations-grid">
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=80" alt="Banff, Canada">
+                    <div class="dest-shade"></div>
+                    <span class="rating-pill"><i class="fa-solid fa-star"></i> 4.9</span>
+                    <div class="dest-meta">
+                        <h3>Banff, Canada</h3>
+                        <p>Majestic Lakes &amp; Mountains</p>
+                        <div class="dest-footer">
+                            <span>Starting from</span>
+                            <strong>$649</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=700&q=80" alt="Maldives">
+                    <div class="dest-shade"></div>
+                    <span class="rating-pill"><i class="fa-solid fa-star"></i> 4.7</span>
+                    <div class="dest-meta">
+                        <h3>Maldives</h3>
+                        <p>Tropical Paradise</p>
+                        <div class="dest-footer">
+                            <span>Starting from</span>
+                            <strong>$899</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=80" alt="Kyoto, Japan">
+                    <div class="dest-shade"></div>
+                    <span class="rating-pill"><i class="fa-solid fa-star"></i> 4.8</span>
+                    <div class="dest-meta">
+                        <h3>Kyoto, Japan</h3>
+                        <p>Timeless Culture</p>
+                        <div class="dest-footer">
+                            <span>Starting from</span>
+                            <strong>$799</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=700&q=80" alt="Iceland">
+                    <div class="dest-shade"></div>
+                    <span class="rating-pill"><i class="fa-solid fa-star"></i> 4.9</span>
+                    <div class="dest-meta">
+                        <h3>Iceland</h3>
+                        <p>Land of Fire &amp; Ice</p>
+                        <div class="dest-footer">
+                            <span>Starting from</span>
+                            <strong>$749</strong>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Category Pills -->
+            <div class="category-row">
+                <a href="#destinations" class="cat-pill"><i class="fa-solid fa-mountain"></i> Adventure</a>
+                <a href="#destinations" class="cat-pill"><i class="fa-solid fa-umbrella-beach"></i> Beach</a>
+                <a href="#destinations" class="cat-pill"><i class="fa-solid fa-leaf"></i> Nature</a>
+                <a href="#destinations" class="cat-pill"><i class="fa-solid fa-landmark"></i> Culture</a>
+                <a href="#destinations" class="cat-pill"><i class="fa-regular fa-heart"></i> Honeymoon</a>
+                <a href="#destinations" class="cat-pill"><i class="fa-solid fa-people-group"></i> Family</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Stories & Guides -->
+    <section id="stories" class="section-block">
+        <div class="container">
+            <div class="stories-panel">
+                <div class="stories-intro">
+                    <span class="mini-label">Need Inspiration?</span>
+                    <h2>Travel Stories &amp; Guides</h2>
+                    <p>Get travel tips, destination guides, and inspiring stories from around the world.</p>
+                    <a href="#offer" class="btn btn-forest">Read Travel Stories <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="stories-cards">
+                    <article class="story-card">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="10 Hidden Gems in Europe">
+                        <div class="story-body">
+                            <h4>10 Hidden Gems in Europe</h4>
+                            <span>5 min read</span>
+                        </div>
+                    </article>
+
+                    <article class="story-card">
+                        <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=600&q=80" alt="Packing Essentials for Every Trip">
+                        <div class="story-body">
+                            <h4>Packing Essentials for Every Trip</h4>
+                            <span>4 min read</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section id="offer" class="section-block">
+        <div class="container">
+            <div class="offer-banner">
+                <div class="offer-photo">
+                    <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=900&q=80" alt="Scenic Mountain Lake">
+                </div>
+                <div class="offer-panel">
+                    <span class="offer-tag">SPECIAL OFFER</span>
+                    <h2>Your Next Adventure<br>Starts Here</h2>
+                    <p>Exclusive packages. Flexible bookings. Memories that last a lifetime.</p>
+                    <a href="#footer" class="btn btn-amber">Discover Packages</a>
+                </div>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="stats-strip">
+                <div class="stat-box">
+                    <span class="stat-ico"><i class="fa-solid fa-earth-americas"></i></span>
+                    <div>
+                        <strong>100+</strong>
+                        <span>Destinations</span>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-ico"><i class="fa-solid fa-user-check"></i></span>
+                    <div>
+                        <strong>50K+</strong>
+                        <span>Happy Travelers</span>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-ico"><i class="fa-regular fa-star"></i></span>
+                    <div>
+                        <strong>4.8 <i class="fa-solid fa-star star-gold"></i></strong>
+                        <span>Average Rating</span>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-ico"><i class="fa-regular fa-clock"></i></span>
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#" class="brand">
+                    <span class="brand-badge"><i class="fa-solid fa-mountain-sun"></i></span>
+                    <span class="brand-text">
+                        <strong>Pomaii</strong>
+                        <small>Explore, Dream, Discover.</small>
+                    </span>
+                </a>
+                <div class="social-links">
+                    <span>Follow Us</span>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <p>Helping you get closer to the world's most inspiring places with unforgettable travel experiences.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Company</h5>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Top Destinations</h5>
+                    <ul>
+                        <li><a href="#">Bali, Indonesia</a></li>
+                        <li><a href="#">Switzerland</a></li>
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">New Zealand</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col newsletter-col">
+                    <h5>Newsletter</h5>
+                    <p>Subscribe for travel inspiration and exclusive deals.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-forest-sm">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Pomaii. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
